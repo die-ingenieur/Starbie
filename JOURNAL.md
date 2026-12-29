@@ -10,14 +10,14 @@
 
 | Week | Tier | Hours logged | Entries |
 | --- | --- | --- | --- |
-| Week 1 | Tier 1 | 15.64h | 4 |
+| Week 1 | Tier 1 | 9.47h | 4 |
 
 ## Contents
 
 1. [2026-10-09: current progress:](#2026-10-09-current-progress)
 2. [2026-10-11: Worked on:](#2026-10-11-worked-on)
 3. [2026-10-29: coding - 30min](#2026-10-29-coding---30min)
-4. [2026-12-28: Work session](#2026-12-28-work-session)
+4. [2026-12-28: Work sessionhhWork sessionhhWork sessionhhWork sessionhhWork sessionhhWork sessionhhWork sessionhhWork sessionhhWork sessionhhWork sessionhhWork sessionhhWork sessionhhWork sessionhhWork sessionhhWork](#2026-12-28-work-sessionhhwork-sessionhhwork-sessionhhwork-se)
 
 ## Design
 
@@ -127,18 +127,12 @@ I also made the pet using an editor and not a premade model so that is also inlc
 
 ## Build
 
-### 2026-12-28: Work session
+### 2026-12-28: Work sessionhhWork sessionhhWork sessionhhWork sessionhhWork sessionhhWork sessionhhWork sessionhhWork sessionhhWork sessionhhWork sessionhhWork sessionhhWork sessionhhWork sessionhhWork sessionhhWork
 
-**7.17h**
+**1h**
 
-[Timelapse](https://lookout.hackclub.com/api/media/f1e7bcad-ec77-47b3-b1d5-8ff4b6093496/video.mp4)
+Work sessionhhWork sessionhhWork sessionhhWork sessionhhWork sessionhhWork sessionhhWork sessionhhWork sessionhhWork sessionhhWork sessionhhWork sessionhhWork sessionhhWork sessionhhWork sessionhhWork sessionhhWork sessionhh
 
-[Timelapse](https://lookout.hackclub.com/api/media/b7e85a55-f9e8-4aca-876d-a0357748b234/video.mp4)
+![image](https://halflife.hackclub-assets.com/sessions/427hODD7h4ylsfNe58I5XNpn8qGPPHsr/3141c8158017a5377df4681158e9c3e45d96cc078fd6e8e1cc1eda2b462a8227.png)
 
-[Timelapse](https://lookout.hackclub.com/api/media/92448e84-bb99-443e-ae06-825678fa05eb/video.mp4)
-
-[Timelapse](https://lookout.hackclub.com/api/media/ef42aa0b-c683-492f-8b46-29d4555761bf/video.mp4)
-
-[Timelapse](https://lookout.hackclub.com/api/media/bf55965e-c4d0-4233-8fa2-996156304c59/video.mp4)
-
-[Timelapse](https://lookout.hackclub.com/api/media/4c85f668-8dfb-44b2-8dc1-35cce93e1b8d/video.mp4)
+![image](https://halflife.hackclub-assets.com/sessions/427hODD7h4ylsfNe58I5XNpn8qGPPHsr/a6be7cc100a818a0808d625ade0bb783c81d21a866403081b740fa9b6cf1508b.png)
